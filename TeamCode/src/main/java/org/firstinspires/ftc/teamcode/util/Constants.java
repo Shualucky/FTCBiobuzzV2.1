@@ -1,4 +1,13 @@
 package org.firstinspires.ftc.teamcode.util;
 
-public class Constants {
+public final class Constants {
+
+    public static final String FRONT_LEFT = "frontLeft";
+    public static final String FRONT_RIGHT = "frontRight";
+    public static final String BACK_LEFT = "backLeft";
+    public static final String BACK_RIGHT = "backRight";
+
+    public static final String PINPOINT = "pinpoint";
+
+    private Constants() {}
 }
